@@ -1,7 +1,7 @@
-## Hi there 👋 (Mostly my commit on company & clients repo)
+## Hi there 👋 
 
 
-### ✨Welcome to My Personal Repository✨
+### ✨Welcome to My Personal Repository✨  (Mostly my commit on company & clients repo)
 
 My Name is Muhammad Haekal Sutrisna
 - 🔭 I’m currently working as Technology Consultant If you want to get more information about me, please kindly follow my [Linkedin](https://linkedin.com/in/haekalsutrisna/)
